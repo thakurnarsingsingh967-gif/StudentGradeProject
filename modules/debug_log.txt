@@ -1,0 +1,12 @@
+DEBUGGING NOTES:
+1. Error: Grade calculation incorrect for boundaries.
+   - Issue: Using > instead of >=.
+   - Fix: Updated all comparisons to >= for correct grade mapping.
+
+2. Error: Empty input caused crash.
+   - Fix: Added .strip() and checked for empty string in input_validation.py.
+
+3. Error: Crashed when user typed letters.
+   - Fix: Wrapped conversion in try/except block to catch ValueError.
+
+4. Verified test cases and confirmed correct outputs.
